@@ -1,6 +1,13 @@
 {
   "versoes": [
     {
+      "versao": "0.20.1",
+      "data": "28/11/2026",
+      "itens": [
+        "Instalação mais segura: o app agora é gerado no modo final, o que reduz os avisos do Play Protect ao instalar."
+      ]
+    },
+    {
       "versao": "0.20.0",
       "data": "27/11/2026",
       "itens": [
