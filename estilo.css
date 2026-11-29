@@ -136,6 +136,7 @@ h1, h2, h3 { font-family: var(--fonte-titulo); color: var(--tinta); line-height:
 .faixa .recipiente { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 12px; }
 .faixa .titulo { color: var(--suave); font-size: .9rem; font-weight: 600; margin-right: 6px; }
 .etiqueta { background: var(--fundo-alt); border: 1px solid var(--borda); color: var(--texto); font-size: .88rem; font-weight: 500; padding: 6px 14px; border-radius: 999px; }
+.etiqueta.mais { background: transparent; border-style: dashed; color: var(--suave); }
 
 /* Recursos */
 .grade-recursos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
