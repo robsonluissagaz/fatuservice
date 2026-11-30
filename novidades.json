@@ -1,6 +1,15 @@
 {
   "versoes": [
     {
+      "versao": "0.20.2",
+      "data": "30/11/2026",
+      "itens": [
+        "Enviar a foto do item do inventário pelo WhatsApp: abra o item e toque em \"Enviar foto pelo WhatsApp\". Dá para mandar só a foto ou com nome, descrição e preço (a legenda fica copiada para colar).",
+        "Teste grátis agora com 30 dias.",
+        "O CPF ou CNPJ passou a ser obrigatório nos dados da empresa. O teste grátis vale uma vez por empresa."
+      ]
+    },
+    {
       "versao": "0.20.1",
       "data": "28/11/2026",
       "itens": [
