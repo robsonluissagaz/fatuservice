@@ -1,6 +1,13 @@
 {
   "versoes": [
     {
+      "versao": "0.20.3",
+      "data": "02/12/2026",
+      "itens": [
+        "Ordem de serviço de um serviço que ainda não aconteceu agora vai como confirmação do agendamento: aparece \"Agendado para\" com a data e o horário, sem \"pagamento pendente\" e sem QR Code. Depois do horário do serviço, a nota volta a ser de cobrança, com o Pix."
+      ]
+    },
+    {
       "versao": "0.20.2",
       "data": "30/11/2026",
       "itens": [
