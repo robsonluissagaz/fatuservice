@@ -2,6 +2,17 @@
   "versao_minima": "0.20.2",
   "versoes": [
     {
+      "versao": "0.21.0",
+      "data": "02/12/2026",
+      "resumo": "\"Serviços ativos\" virou \"Agendamentos\", e o valor da mão de obra agora é opcional.",
+      "itens": [
+        "A tela \"Serviços ativos\" agora se chama \"Agendamentos\".",
+        "O valor da mão de obra ficou opcional ao criar o serviço. Sem valor, o serviço aparece como \"Valor a definir\" (só para você).",
+        "A confirmação do agendamento enviada ao cliente (PDF ou texto) com valor a definir leva só cliente, endereço, data, horário e descrição, sem nenhuma menção a valor ou Pix.",
+        "Na hora de cobrar (nota depois do horário, QR Code Pix ou Gerar cobrança), o app pede para informar o valor antes. Serviços com valor a definir ficam de fora da cobrança até receberem o valor."
+      ]
+    },
+    {
       "versao": "0.20.3",
       "data": "02/12/2026",
       "resumo": "Ordem de serviço de serviço agendado agora vai como confirmação, sem pagamento pendente.",
