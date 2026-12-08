@@ -2,6 +2,19 @@
   "versao_minima": "0.20.2",
   "versoes": [
     {
+      "versao": "0.21.1",
+      "data": "08/12/2026",
+      "resumo": "Formas de pagamento: diga como você aceita receber e registre como o cliente pagou.",
+      "itens": [
+        "Nos dados da empresa, marque as formas de pagamento que você aceita além do Pix: dinheiro, cartão de débito, cartão de crédito (à vista ou parcelado em até quantas vezes), boleto e transferência.",
+        "Cobranças pelo WhatsApp, ordens de serviço e orçamentos passam a mostrar as outras formas que você aceita.",
+        "No orçamento, as formas de pagamento agora são escolhidas numa lista, sem precisar digitar.",
+        "Ao marcar um serviço como pago, escolha como o cliente pagou. As Análises e o relatório em PDF mostram quanto entrou por cada forma de pagamento.",
+        "Os campos de texto voltaram a mostrar as sugestões de palavras do teclado do celular.",
+        "O link \"Recebi um convite\" não passa mais da borda da tela."
+      ]
+    },
+    {
       "versao": "0.21.0",
       "data": "02/12/2026",
       "resumo": "\"Serviços ativos\" virou \"Agendamentos\", e o valor da mão de obra agora é opcional.",
