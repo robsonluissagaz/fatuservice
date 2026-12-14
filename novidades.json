@@ -2,6 +2,20 @@
   "versao_minima": "0.20.2",
   "versoes": [
     {
+      "versao": "0.22.0",
+      "data": "15/12/2026",
+      "resumo": "Assistente por voz, quem vai fazer cada serviço e o nome de cada pessoa da equipe.",
+      "itens": [
+        "Novo assistente por voz (plano + Análises/Assistente): fale ou digite \"agendar limpeza para o João amanhã às 14h\", \"cadastrar cliente\", \"a Maria pagou no Pix\", \"o que tenho amanhã?\" ou \"quem está me devendo?\". Ele confirma antes de gravar.",
+        "Os planos + Análises agora se chamam + Análises/Assistente.",
+        "Empresa com mais pessoas: cada serviço tem quem vai fazer. O dono e os administradores escolhem ao criar, editar ou na tela do serviço.",
+        "O funcionário vê só os serviços dele e marca como concluído quando terminar.",
+        "Ao convidar um administrador ou funcionário, informe o nome da pessoa. Ele aparece na lista da equipe e na escolha de quem vai fazer o serviço.",
+        "Corrigido: com o teclado do Google (Gboard), letras de um texto já apagado podiam voltar ao campo enquanto você digitava.",
+        "Nova opção \"Quem vê os meus dados?\" na tela Ajuda e suporte, explicando onde ficam os seus dados e quem tem acesso."
+      ]
+    },
+    {
       "versao": "0.21.1",
       "data": "08/12/2026",
       "resumo": "Formas de pagamento: diga como você aceita receber e registre como o cliente pagou.",
